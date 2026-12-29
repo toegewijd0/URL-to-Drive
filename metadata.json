@@ -1,0 +1,8 @@
+{
+  "name": "URL to Google Drive Uploader",
+  "description": "Download any direct file or video URL in the browser and upload it straight to a Google Drive folder using chunked resumable uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
